@@ -1,0 +1,3 @@
+﻿kode,nama,kategori,stok_total,stok_tersedia,stok_dipinjam,stok_rusak_ringan,stok_rusak_berat
+ALT-001,Komputer,Elektronik,5,2,2,0,1
+ALT-002,Kabel LAN,Mekanik,20,20,0,0,0

@@ -1,0 +1,4 @@
+﻿id_transaksi,jenis,nim,nama_mahasiswa,kode_alat,nama_alat,jumlah,tanggal_pinjam,batas_kembali,kondisi,tanggal_kembali,status
+TRX-001,PINJAM,12345,Jeon Wonwoo,ALT-001,Komputer,2,2026-12-04,2026-12-07,,,DIPINJAM
+TRX-002,PINJAM,12345,Jeon Wonwoo,ALT-001,Komputer,1,2026-12-04,2026-12-05,,,SELESAI
+TRX-002,KEMBALI,12345,Jeon Wonwoo,ALT-001,Komputer,1,2026-12-04,2026-12-05,RUSAK_BERAT,2026-12-04,SELESAI
