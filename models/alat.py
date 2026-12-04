@@ -89,3 +89,16 @@ class Alat:
                 f"Dipinjam: {self.__stok_dipinjam} | "
                 f"Rusak ringan: {self.__stok_rusak_ringan} | "
                 f"Rusak berat: {self.__stok_rusak_berat}")
+
+    def pulihkan_stok(self, tersedia: int, dipinjam: int,
+                      rusak_ringan: int, rusak_berat: int) -> None:
+        """Mengisi stok hasil baca CSV. Jumlah keempatnya harus sama dengan stok total."""
+        angka = (tersedia, dipinjam, rusak_ringan, rusak_berat)
+        if min(angka) < 0 or sum(angka) != self.__stok_total:
+            raise ValueError(
+                f"Stok '{self.__nama}' tidak cocok: transaksi memakai lebih banyak "
+                f"unit daripada stok total ({self.__stok_total}).")
+        self.__stok_tersedia = tersedia
+        self.__stok_dipinjam = dipinjam
+        self.__stok_rusak_ringan = rusak_ringan
+        self.__stok_rusak_berat = rusak_berat
