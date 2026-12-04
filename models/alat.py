@@ -83,13 +83,6 @@ class Alat:
     def ada_rusak(self) -> bool:
         return (self.__stok_rusak_ringan + self.__stok_rusak_berat) > 0
 
-    def __str__(self) -> str:
-        return (f"[{self.__kode}] {self.__nama} ({self.__kategori}) | "
-                f"Total: {self.__stok_total} | Tersedia: {self.__stok_tersedia} | "
-                f"Dipinjam: {self.__stok_dipinjam} | "
-                f"Rusak ringan: {self.__stok_rusak_ringan} | "
-                f"Rusak berat: {self.__stok_rusak_berat}")
-
     def pulihkan_stok(self, tersedia: int, dipinjam: int,
                       rusak_ringan: int, rusak_berat: int) -> None:
         """Mengisi stok hasil baca CSV. Jumlah keempatnya harus sama dengan stok total."""
@@ -102,3 +95,12 @@ class Alat:
         self.__stok_dipinjam = dipinjam
         self.__stok_rusak_ringan = rusak_ringan
         self.__stok_rusak_berat = rusak_berat
+
+    def __str__(self) -> str:
+        return (f"[{self.__kode}] {self.__nama} ({self.__kategori}) | "
+                f"Total: {self.__stok_total} | Tersedia: {self.__stok_tersedia} | "
+                f"Dipinjam: {self.__stok_dipinjam} | "
+                f"Rusak ringan: {self.__stok_rusak_ringan} | "
+                f"Rusak berat: {self.__stok_rusak_berat}")
+
+    
